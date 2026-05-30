@@ -1,0 +1,6 @@
+{
+  "name": "Crypto Trading Landing Page",
+  "description": "A modern, responsive landing page for a cryptocurrency trading platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
